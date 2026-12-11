@@ -24,4 +24,4 @@ This project analyses employee and department data using Python, Pandas, NumPy a
 4. HR has 2 employees.
 5. IT has 3 employees and Finance has 1 employee.
 
-Project status: Initial analysis complete.
+Project status: Final analysis on feature branch.
